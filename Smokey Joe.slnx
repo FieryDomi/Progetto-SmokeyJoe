@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Smokey Joe/Smokey Joe.vcxproj" Id="f12b76f6-b5d5-4c01-819e-952552a715e6" />
+</Solution>
