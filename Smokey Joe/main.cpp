@@ -12,10 +12,10 @@
 
 #include "immediate2d.h"
 
-void run() {
-    DrawPixel(10, 10, Red);
-    DrawLine(10, 10, 10, 50, 1, Red);
+int altezza_rimorchio = 40;
+int larghezza_rimorchio = 15;
 
-    DrawString(100, 50, "CIAO MONDO", "Arial", 10, Green, true);
-    DrawRectangle(20, 20, 60, 100, Blue, Red);
+void run() {
+
+    DrawRectangle(IMM2D_HEIGHT/2 - larghezza_rimorchio/2, IMM2D_WIDTH/2, larghezza_rimorchio, altezza_rimorchio, Black, white);
 }

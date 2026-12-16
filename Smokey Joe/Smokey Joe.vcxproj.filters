@@ -20,7 +20,7 @@
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="..\..\..\..\Downloads\immediate2d.h">
+    <ClInclude Include="immediate2d.h">
       <Filter>File di intestazione</Filter>
     </ClInclude>
   </ItemGroup>

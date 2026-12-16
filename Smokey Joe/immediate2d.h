@@ -101,6 +101,7 @@ constexpr Color MakeColor(int red, int green, int blue);
 // Here are some colors to get you started.
 static const Color Transparent =  0U;
 static const Color Black =        MakeColor(  0,   0,   0);
+static const Color black =        MakeColor(  0,   0,   0);
 static const Color Blue =         MakeColor(  0,   0, 170);
 static const Color Green =        MakeColor(  0, 170,   0);
 static const Color Cyan =         MakeColor(  0, 170, 170);
@@ -116,6 +117,7 @@ static const Color LightRed =     MakeColor(255,  85,  85);
 static const Color LightMagenta = MakeColor(255,  85, 255);
 static const Color Yellow =       MakeColor(255, 255,  85);
 static const Color White =        MakeColor(255, 255, 255);
+static const Color white =        MakeColor(255, 255, 255);
 
 // MakeColorHSB is like MakeColor but instead of using red, green, and blue
 // values, you get to specify the hue.  This is ideal for making rainbows!
